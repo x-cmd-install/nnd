@@ -47,12 +47,12 @@ Total: **41,513** lines of code across **97** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 3 | 0 | 0 | 2 | 3 | 11 |
-| 360d | 2025-12-05 | 16 | 7 | 0 | 8 | 7 | 45 |
-| last720d | 2024-12-10 | 78 | 9 | 0 | 42 | 16 | 160 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last180d | 2026-06-04 | 3 | 0 | 0 | 2 | 3 | 11 |
+| 360d | 2025-12-06 | 16 | 7 | 0 | 7 | 6 | 45 |
+| last720d | 2024-12-11 | 78 | 9 | 0 | 42 | 16 | 159 |
 
 ## Release assets
 
@@ -60,14 +60,6 @@ Total: **41,513** lines of code across **97** files in the top 5 languages.
 |-------|-----:|--------|
 | [nnd](https://github.com/al13n321/nnd/releases/download/v0.80/nnd) | 17.2 MiB | `other` |
 | [nnd-dbgo](https://github.com/al13n321/nnd/releases/download/v0.80/nnd-dbgo) | 130.4 MiB | `other` |
-
-## Distribution status
-
-Reported by **6** distros on [repology.org](https://repology.org/project/nnd). **4** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.80` | ✅ latest |
 
 ## Improve this data
 
@@ -78,4 +70,4 @@ Install metadata for nnd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:44:10Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:31:06Z._
