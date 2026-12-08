@@ -56,6 +56,17 @@
     - sinjin2300@github
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: nnd
+  visiblename: nnd
+  version: "0.80"
+  origversion: null
+  status: newest
+  summary: Debugger for Linux
+  maintainers:
+    - sinjin2300@github
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: nnd
   visiblename: nnd
