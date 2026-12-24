@@ -32,27 +32,27 @@ Total: **41,513** lines of code across **97** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.80` (2026-07-09)
-- **Last commit**: 2026-07-09
+- **Last commit**: 2026-12-24
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 1,744 · **Forks**: 39 · **Open issues**: 58 · **Contributors**: 18
+- **Stars**: 1,744 · **Forks**: 40 · **Open issues**: 59 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 16 · **Commits**: 282
+- **Releases**: 78 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 17 · **Commits**: 283
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last180d | 2026-06-26 | 2 | 0 | 0 | 2 | 1 | 11 |
-| 360d | 2025-12-28 | 15 | 7 | 0 | 6 | 4 | 42 |
-| last720d | 2025-01-02 | 78 | 9 | 0 | 42 | 16 | 158 |
+| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 1 | 1 |
+| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 1 | 1 |
+| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 2 | 1 |
+| last180d | 2026-06-27 | 2 | 0 | 0 | 2 | 2 | 12 |
+| 360d | 2025-12-29 | 14 | 7 | 0 | 6 | 5 | 43 |
+| last720d | 2025-01-03 | 78 | 9 | 0 | 42 | 17 | 159 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for nnd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:17:20Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:24:29Z._
