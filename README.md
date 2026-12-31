@@ -41,18 +41,18 @@ Total: **41,513** lines of code across **97** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 78 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 42 · **Open issues**: 17 · **Commits**: 283
+- **Releases**: 78 · **Merged PRs**: 9 · **Open PRs**: 0 · **Closed issues**: 43 · **Open issues**: 16 · **Commits**: 283
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 1 | 1 |
-| last60d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 1 |
-| 90d | 2026-10-01 | 0 | 0 | 0 | 0 | 2 | 1 |
-| last180d | 2026-07-03 | 2 | 0 | 0 | 1 | 2 | 2 |
-| 360d | 2026-01-04 | 12 | 3 | 0 | 4 | 5 | 30 |
-| last720d | 2025-01-09 | 78 | 9 | 0 | 42 | 17 | 159 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 1 | 0 | 1 |
+| last60d | 2026-11-01 | 0 | 0 | 0 | 1 | 0 | 1 |
+| 90d | 2026-10-02 | 0 | 0 | 0 | 1 | 1 | 1 |
+| last180d | 2026-07-04 | 2 | 0 | 0 | 2 | 1 | 2 |
+| 360d | 2026-01-05 | 12 | 3 | 0 | 5 | 4 | 30 |
+| last720d | 2025-01-10 | 78 | 9 | 0 | 43 | 16 | 159 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for nnd lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:51:02Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:51:56Z._
